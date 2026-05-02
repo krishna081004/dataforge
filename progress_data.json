@@ -1,0 +1,23 @@
+{
+  "completed_topics": {},
+  "daily_plan": [],
+  "skill_scores": {
+    "Python scripting": 1,
+    "SQL querying": 1,
+    "PostgreSQL": 1,
+    "Git/GitHub": 1,
+    "Data modeling": 1,
+    "Docker": 1,
+    "dbt or Airflow": 1,
+    "Spark or Kafka": 1,
+    "Testing and documentation": 1
+  },
+  "learner_notes": "",
+  "xp": 0,
+  "challenges_done": {},
+  "last_visit": "2026-05-03",
+  "pomodoro_count": 0,
+  "profile_name": "",
+  "profile_avatar": "\ud83e\uddd1\u200d\ud83d\udcbb",
+  "bookmarks": []
+}
